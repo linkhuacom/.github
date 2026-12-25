@@ -6,7 +6,7 @@
 
 **海外华人找工作、找房子、淘二手、找靠谱的本地商家。**
 
-[linkhua.com](https://linkhua.com) · [装到手机桌面](https://linkhua.com/install) · [领华论坛](https://forum.linkhua.com)
+[linkhua.com](https://linkhua.com) · [装到手机桌面](https://linkhua.com/install)
 
 </div>
 
